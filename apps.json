@@ -1,0 +1,40 @@
+{
+  "site": "https://USERNAME.github.io/REPO",
+  "links": {
+    "instagram": "https://www.instagram.com/pro9x_",
+    "facebook": "https://www.facebook.com/share/1Esa1CR6uh/",
+    "whatsapp": "https://whatsapp.com/channel/0029VbD22qB0bIdwNo6t0M0w",
+    "contact": "",
+    "privacy": ""
+  },
+  "apps": [
+    {
+      "id": "sheru-bhai-billionaire",
+      "name": "Sheru Bhai Billionaire",
+      "tagline": "Build Your Empire, Become a Billionaire!",
+      "category": "games",
+      "featured": true,
+      "icon": "apps/sheru-bhai-billionaire/icon.webp",
+      "banner": "apps/sheru-bhai-billionaire/banner.webp",
+      "share": "apps/sheru-bhai-billionaire/share.jpg",
+      "screenshots": [
+        "apps/sheru-bhai-billionaire/shot1.webp",
+        "apps/sheru-bhai-billionaire/shot2.webp",
+        "apps/sheru-bhai-billionaire/shot3.webp",
+        "apps/sheru-bhai-billionaire/shot4.webp",
+        "apps/sheru-bhai-billionaire/shot5.webp"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-22",
+      "apk": "",
+      "about": "Sheru Bhai Billionaire में अपना बिजनेस बढ़ाएँ, पैसे कमाएँ और अमीर बनें। Auction में Bikes, Cars, Planes, Helicopters और Houses जीतें। Mera Khazana में अपनी Luxury Collection देखें।",
+      "whatsNew": {
+        "notes": [
+          "First release",
+          "Auction: Bikes, Cars, Planes, Helicopters, Houses",
+          "Mera Khazana luxury collection"
+        ]
+      }
+    }
+  ]
+}
