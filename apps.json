@@ -25,8 +25,8 @@
         "apps/sheru-bhai-billionaire/shot5.webp"
       ],
       "version": "1.0.0",
-      "updated": "2026-12-22",
-      "apk": "",
+      "updated": "2026-12-26",
+      "apk": "https://github.com/pro9x-india/All-Pro9x/releases/download/sheru-bhai-billionaire-1.0.0/Sheru.Bhai.Billionaire_1.0.0.apk",
       "about": "Sheru Bhai Billionaire में अपना बिजनेस बढ़ाएँ, पैसे कमाएँ और अमीर बनें। Auction में Bikes, Cars, Planes, Helicopters और Houses जीतें। Mera Khazana में अपनी Luxury Collection देखें।",
       "whatsNew": {
         "notes": [
@@ -34,7 +34,8 @@
           "Auction: Bikes, Cars, Planes, Helicopters, Houses",
           "Mera Khazana luxury collection"
         ]
-      }
+      },
+      "size": "3.84 MB"
     }
   ]
 }
